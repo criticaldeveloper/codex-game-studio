@@ -2,17 +2,17 @@
 
 Turn a single Codex workspace into a structured game-development studio.
 
-This is a Codex-native migration of the Claude Code Game Studios concept: 49 studio roles, 72 workflow skills, 12 validation hook scripts, 11 path-scoped rule files, and a large template library for design, production, QA, and release work.
+This is a Codex-native migration of the [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) concept: 49 studio roles, 72 workflow skills, 12 validation hook scripts, 11 path-scoped rule files, and a large template library for design, production, QA, and release work.
 
 ## What's Included
 
-| Category | Count | Location | Purpose |
-| --- | ---: | --- | --- |
-| Studio roles | 49 | `.codex/agents/` | Director, lead, specialist, engine, QA, production, and content role prompts |
-| Codex skills | 72 | `.codex/skills/` | Workflow instructions such as `$start`, `$brainstorm`, `$design-system`, `$dev-story`, and `$gate-check` |
-| Hook scripts | 12 | `.codex/hooks/` | Portable validation scripts migrated from Claude hooks; run manually or wire into your own automation |
-| Rules | 11 | `.codex/rules/` | Path-scoped coding and content standards |
-| Templates | 39+ | `.codex/docs/templates/` | GDDs, ADRs, sprint plans, UX specs, QA docs, release notes, and more |
+| Category     | Count | Location                 | Purpose                                                                                                  |
+| ------------ | ----: | ------------------------ | -------------------------------------------------------------------------------------------------------- |
+| Studio roles |    49 | `.codex/agents/`         | Director, lead, specialist, engine, QA, production, and content role prompts                             |
+| Codex skills |    72 | `.codex/skills/`         | Workflow instructions such as `$start`, `$brainstorm`, `$design-system`, `$dev-story`, and `$gate-check` |
+| Hook scripts |    12 | `.codex/hooks/`          | Portable validation scripts migrated from Claude hooks; run manually or wire into your own automation    |
+| Rules        |    11 | `.codex/rules/`          | Path-scoped coding and content standards                                                                 |
+| Templates    |   39+ | `.codex/docs/templates/` | GDDs, ADRs, sprint plans, UX specs, QA docs, release notes, and more                                     |
 
 ## Codex Entry Point
 
